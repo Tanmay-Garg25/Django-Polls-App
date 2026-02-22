@@ -1,0 +1,8 @@
+li a {
+    color: #40E0D0;
+}
+
+body {
+    background: white url("images/polls_background.jpg") no-repeat;
+    background-size: cover; 
+}

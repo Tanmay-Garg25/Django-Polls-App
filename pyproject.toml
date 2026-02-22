@@ -1,0 +1,31 @@
+[project]
+name = "mysite"
+version = "0.1.0"
+description = "Django Poll"
+authors = [
+    {name = "Tanmay",email = "tannmayg257@gmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "django (>=6.0.2,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "django-stubs (>=5.2.9,<6.0.0)",
+    "mypy (>=1.19.1,<2.0.0)",
+    "isort (>=8.0.0,<9.0.0)",
+    "black (>=26.1.0,<27.0.0)",
+    "ipython (>=9.10.0,<10.0.0)"
+]
+
+[tool.mypy]
+plugins = ["mypy_django_plugin.main"]
+
+[tool.django-stubs]
+django_settings_module = "mysite.settings"

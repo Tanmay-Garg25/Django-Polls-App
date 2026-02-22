@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Poetry
+.poetry/
+
+# VS Code
+.vscode/
